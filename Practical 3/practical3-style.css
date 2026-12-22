@@ -1,0 +1,36 @@
+/* Colours, fonts and background */
+body { font-family: Verdana, sans-serif; background: #eef4f8; color: #1d2b36; margin: 20px; }
+header { text-align: center; color: #0b5563; }
+
+/* Flexbox layout */
+main { display: flex; gap: 20px; }
+
+/* Border, margin, padding and width */
+section {
+  width: 33%;
+  background: white;
+  border: 2px solid #0b5563;
+  border-radius: 8px;
+  margin: 5px;
+  padding: 20px;
+}
+
+/* Pseudo-class hover effects */
+section:hover { background: #fff3c4; }
+a:hover { color: #c0392b; }
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  main { flex-direction: column; }
+  section { width: auto; }
+}
+footer {
+  background: #0b5563;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+footer a { color: #ffd166; }
+footer a:hover { color: white; }
